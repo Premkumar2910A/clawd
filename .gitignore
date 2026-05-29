@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+tmp/
+logs/
+data/**/*.json
+*.log
+.DS_Store
+.idea/
+.vscode/
