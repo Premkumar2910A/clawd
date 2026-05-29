@@ -1,6 +1,10 @@
-# AlphaTales Lead Intelligence Pipeline
+# clawd - OpenClaw Agent Workflow
 
-This repository defines an OpenClaw-friendly multi-agent pipeline for:
+This repository defines an **OpenClaw-friendly agent workflow** for prompt-first lead intelligence, JSON auditability, and HubSpot handoff design.
+
+Tags: `openclaw` `ai-agents` `multi-agent` `prompt-engineering` `lead-intelligence` `hubspot` `json-workflows`
+
+The workflow is built for:
 
 1. finding potential leads from LinkedIn profiles
 2. finding pain signals from LinkedIn posts and comments
